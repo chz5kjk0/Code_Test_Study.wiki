@@ -2,4 +2,4 @@
 
 
 ### 📜스터디 일지
-[스터디 1회차](https://github.com/chz5kjk0/Code_Test_Study/wiki/스터디 일지)
+[스터디 1회차](https://github.com/chz5kjk0/Code_Test_Study/wiki/study-log)
